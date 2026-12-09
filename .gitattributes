@@ -1,0 +1,29 @@
+* text=auto eol=lf
+# Exported from the maintainer's source on each release: edits go there (see AGENTS.md).
+.gitignore linguist-generated=true
+README.md linguist-generated=true
+docs/status-file.md linguist-generated=true
+bin/jobs linguist-generated=true
+registry.sample.json linguist-generated=true
+examples/write-status.sh linguist-generated=true
+app/build.sh linguist-generated=true
+app/jobs-menubar.plist.template linguist-generated=true
+app/Sources/main.swift linguist-generated=true
+app/Sources/Model.swift linguist-generated=true
+app/Sources/Panel.swift linguist-generated=true
+app/Sources/Theme.swift linguist-generated=true
+app/tests/DecodeCheck.swift linguist-generated=true
+app/tests/run.sh linguist-generated=true
+tests/test_jobs.py linguist-generated=true
+tests/fixtures/ok.json linguist-generated=true
+tests/fixtures/warn.json linguist-generated=true
+tests/fixtures/error.json linguist-generated=true
+tests/fixtures/stale.json linguist-generated=true
+tests/fixtures/unreadable.json linguist-generated=true
+tests/fixtures/v0.json linguist-generated=true
+tests/fixtures/newer-schema.json linguist-generated=true
+tests/fixtures/detail.json linguist-generated=true
+tests/fixtures/registry.json linguist-generated=true
+tests/fixtures/hostile.json linguist-generated=true
+docs/media/*.png binary
+docs/media/*.gif binary

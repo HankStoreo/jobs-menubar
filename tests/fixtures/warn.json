@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "status": "warn",
+  "summary": "22 of 23 feeds fetched; 1 not checked",
+  "last_run": "2026-11-27T06:15:02Z",
+  "written_at": "2026-11-27T06:15:09Z",
+  "stale_after": "2026-11-28T07:15:00Z",
+  "detail": "detail.json"
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Optional login item for Jobs.app. Don't edit or install this file:
+	     app/build.sh fills in the label, the app's path and the log path, and
+	     writes the result to app/build/<bundle-id>.plist. Install that one with
+	       cp app/build/<bundle-id>.plist ~/Library/LaunchAgents/
+	       launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/<bundle-id>.plist -->
+	<key>Label</key>
+	<string>FILLED-BY-BUILD-SH</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>FILLED-BY-BUILD-SH</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<!-- Restarted if it crashes; Quit Jobs (a clean exit) stays quit until next login. -->
+	<key>KeepAlive</key>
+	<dict>
+		<key>SuccessfulExit</key>
+		<false/>
+	</dict>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>StandardOutPath</key>
+	<string>FILLED-BY-BUILD-SH</string>
+	<key>StandardErrorPath</key>
+	<string>FILLED-BY-BUILD-SH</string>
+</dict>
+</plist>

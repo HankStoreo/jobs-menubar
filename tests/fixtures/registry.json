@@ -1,0 +1,36 @@
+{
+  "label_prefixes": [
+    "com.example."
+  ],
+  "terminal": "terminal",
+  "jobs": {
+    "com.example.ok": {
+      "purpose": "Backs up the notes folder",
+      "status_file": "ok.json",
+      "project": "."
+    },
+    "com.example.warn": {
+      "purpose": "Fetches the morning feeds",
+      "status_file": "warn.json"
+    },
+    "com.example.error": {
+      "status_file": "error.json"
+    },
+    "com.example.stale": {
+      "status_file": "stale.json"
+    },
+    "com.example.unreadable": {
+      "status_file": "unreadable.json"
+    },
+    "com.example.v0": {
+      "status_file": "v0.json",
+      "period_seconds": 86400
+    },
+    "com.example.newer-schema": {
+      "status_file": "newer-schema.json"
+    },
+    "com.example.missing": {
+      "status_file": "no-such-file.json"
+    }
+  }
+}

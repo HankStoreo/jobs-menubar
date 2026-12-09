@@ -1,0 +1,22 @@
+{
+  "findings": [
+    {
+      "kind": "feed",
+      "level": "amber",
+      "subject": "weather-feed",
+      "text": "not checked: timed out"
+    },
+    {
+      "kind": "feed",
+      "level": "ok",
+      "subject": "news-feed",
+      "text": "fetched"
+    },
+    {
+      "kind": "feed",
+      "level": "red",
+      "subject": "rates-feed",
+      "text": "404 since 05:00"
+    }
+  ]
+}

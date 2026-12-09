@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "status": "error",
+  "summary": "source not read: 0 feeds fetched",
+  "last_run": "2026-11-27T06:15:02Z",
+  "written_at": "2026-11-27T06:15:09Z",
+  "stale_after": "2026-11-28T07:15:00Z"
+}

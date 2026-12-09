@@ -1,0 +1,5 @@
+#!/bin/sh
+# Runs a local, uncommitted .git/hooks/commit-msg first if there is one, then blocks AI attribution.
+local_hook="$(git rev-parse --git-dir)/hooks/commit-msg"
+if [ -x "$local_hook" ]; then "$local_hook" "$@" || exit 1; fi
+exec sh tooling/check-trailers.sh "$1"

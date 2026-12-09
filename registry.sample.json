@@ -1,0 +1,25 @@
+{
+  "label_prefixes": [
+    "com.example."
+  ],
+  "terminal": "terminal",
+  "jobs": {
+    "com.example.backup-notes": {
+      "name": "backup-notes",
+      "purpose": "Copies the notes folder to the backup drive every night",
+      "project": "examples",
+      "status_file": "status/backup-notes.json"
+    },
+    "com.example.feeds": {
+      "name": "feeds",
+      "purpose": "Fetches the morning feeds; an older job that writes v0 status",
+      "status_file": "status/feeds.json",
+      "period_seconds": 86400
+    },
+    "com.example.weekly-report": {
+      "name": "weekly-report",
+      "purpose": "Builds the Monday report; hasn't run yet",
+      "status_file": "status/weekly-report.json"
+    }
+  }
+}

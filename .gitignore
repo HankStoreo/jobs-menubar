@@ -1,0 +1,15 @@
+# Built app and build output (rebuild with app/build.sh)
+Jobs.app/
+app/build/
+
+# Your own registry: start from registry.sample.json
+/registry.json
+
+# Status files the sample registry's jobs write
+/status/
+
+# Python
+__pycache__/
+*.pyc
+
+.DS_Store
