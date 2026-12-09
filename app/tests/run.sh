@@ -24,5 +24,5 @@ sys.exit(jobs.main(["jobs", "--json", "--registry", sys.argv[2]],
                    agent_dir=Path(sys.argv[3])))
 PY
 
-swiftc -parse-as-library -o "$WORK/decodecheck" "$ROOT/app/Sources/Model.swift" "$HERE/DecodeCheck.swift"
+swiftc -parse-as-library -module-cache-path "$ROOT/app/build/module-cache" -o "$WORK/decodecheck" "$ROOT/app/Sources/Model.swift" "$HERE/DecodeCheck.swift"
 "$WORK/decodecheck" "$WORK/fixtures.json"

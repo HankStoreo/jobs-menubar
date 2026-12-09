@@ -37,6 +37,7 @@ open app/Jobs.app
 - `<bundle-id>` is yours to choose, in reverse DNS form. It names the app and its login item.
 - The tool path defaults to this repo's `bin/jobs`. It is stored, absolute, in the app's `Info.plist` (written with `plutil`, so any path is safe), so the app keeps working if you move it to `/Applications`. Set `JOBS_TOOL` to override it at run time.
 - The app is signed ad hoc, for your Mac only. Nothing is downloaded and there is no prebuilt binary: build it yourself so you know what runs.
+- The compiler keeps its module cache in `app/build/module-cache`, inside this folder (about 200 MB, git-ignored, removed with the folder).
 
 To start the app at login, `build.sh` also writes `app/build/<bundle-id>.plist` from `app/jobs-menubar.plist.template`. It isn't installed for you:
 

@@ -46,6 +46,7 @@ mkdir -p "$BUILD"
 # -target holds the code to LSMinimumSystemVersion below: an API newer than
 # macOS 13 fails the build instead of the app on an older Mac.
 swiftc -O -whole-module-optimization -target "$(uname -m)-apple-macos13.0" \
+  -module-cache-path "$BUILD/module-cache" \
   -o "$BUILD/jobs-menubar" \
   "$HERE/Sources/Model.swift" "$HERE/Sources/Theme.swift" "$HERE/Sources/Panel.swift" \
   "$HERE/Sources/main.swift" -framework AppKit -framework SwiftUI

@@ -35,7 +35,7 @@ Expected: `Ran 56 tests` then `OK`, then `56/56 checks pass`. Then `bin/jobs` pr
 
 ## Scope
 
-This install changes nothing outside this folder. It writes `registry.json`, `app/Jobs.app` and `app/build/<bundle-id>.plist` here; `swiftc` keeps its usual module cache under `~/Library/Developer` or the temp folder. The tests write only in temp folders they delete.
+This install changes nothing outside this folder. It writes `registry.json`, `app/Jobs.app` and `app/build/<bundle-id>.plist` here. The build and `app/tests/run.sh` keep `swiftc`'s module cache in `app/build/module-cache`, inside this folder (git-ignored). Otherwise the tests write only in temp folders they delete.
 
 Not part of the install; each only on the user's request:
 
