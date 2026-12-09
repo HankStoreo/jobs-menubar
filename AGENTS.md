@@ -33,6 +33,8 @@ app/build.sh com.example.jobs-menubar
 
 Expected: `Ran 56 tests` then `OK`, then `56/56 checks pass`. Then `bin/jobs` prints a table of the three example jobs, and `open app/Jobs.app` puts a second dot in the menu bar.
 
+Opening the app needs the user's desktop session. If `open app/Jobs.app` fails in a sandbox (for example `kLSNoExecutableErr`), don't investigate: ask the user to run `open app/Jobs.app` and confirm the second dot. That is the one step the user may need to do.
+
 ## Scope
 
 This install changes nothing outside this folder. It writes `registry.json`, `app/Jobs.app` and `app/build/<bundle-id>.plist` here. The build and `app/tests/run.sh` keep `swiftc`'s module cache in `app/build/module-cache`, inside this folder (git-ignored). Otherwise the tests write only in temp folders they delete.
