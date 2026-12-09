@@ -1,10 +1,10 @@
 # Command contract: setup, dev, fmt, lint, type, test, test-some, check. check is the fast gate and runs offline.
-# bin/, app/, docs/status-file.md, examples/, tests/, registry.sample.json, README.md and .gitignore are
+# bin/, app/, docs/status-file.md, docs/media/panel.gif, examples/, tests/, registry.sample.json, README.md and .gitignore are
 # exported from the maintainer's source (see .gitattributes): fmt and lint leave them alone.
 .DEFAULT_GOAL := help
 BUNDLE_ID ?= com.example.jobs-menubar
 
-.PHONY: help setup dev fmt lint type test test-py test-app test-some build check check-version check-links check-trailers
+.PHONY: help setup dev fmt lint type test test-py test-app test-some build media check check-version check-links check-trailers
 
 help: ## List the commands
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  make %-14s %s\n", $$1, $$2}'
@@ -37,6 +37,9 @@ test-some: ## One Python test: make test-some T=test_jobs.SomeTest
 
 build: ## Build and ad-hoc sign app/Jobs.app
 	app/build.sh $(BUNDLE_ID)
+
+media: build ## Remake docs/media/panel.gif from the fixtures (needs gifski and ffmpeg)
+	app/media.sh docs/media
 
 check-version: ## The version in app/build.sh is CHANGELOG.md's latest
 	@sh tooling/check-version.sh

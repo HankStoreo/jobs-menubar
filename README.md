@@ -4,7 +4,7 @@ A macOS menu bar dot for your launchd jobs, and the small command-line reader be
 
 The rule it is built around: **nothing shows green unless a fresh status file says ok.** A job that exited 0 but never reported, a report past its own expiry, a file that can't be read: none of these are green.
 
-> Draft: technical content only. Voice and licence to follow.
+<img src="docs/media/panel.gif" width="468" alt="The Jobs panel: five jobs needing attention, red then amber, and three scheduled; one job opened to show its detail, findings and Debug button, in light then dark mode">
 
 ## What's in it
 
@@ -25,7 +25,7 @@ The rule it is built around: **nothing shows green unless a fresh status file sa
 ## Install and build
 
 ```sh
-git clone <this repo> jobs-menubar && cd jobs-menubar
+git clone https://github.com/HankStoreo/jobs-menubar.git && cd jobs-menubar
 cp registry.sample.json registry.json      # then edit it: see "The registry"
 bin/jobs                                   # the table, in the terminal
 app/build.sh com.yourname.jobs-menubar     # builds and ad-hoc signs app/Jobs.app
@@ -46,6 +46,14 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.yourname.jobs-menuba
 ```
 
 It restarts the app if it crashes; Quit Jobs stays quit until the next login.
+
+### Install with an agent
+
+Paste this into Claude Code or Codex:
+
+> Clone https://github.com/HankStoreo/jobs-menubar, then install and verify it by following its AGENTS.md. Tell me if any step needs something from me.
+
+[AGENTS.md](AGENTS.md) lists exactly what the install changes and how to undo it.
 
 ## The registry
 
@@ -234,10 +242,16 @@ app/Sources/Panel.swift          the panel (SwiftUI) and --snapshot
 app/Sources/Theme.swift          the panel's colours, sizes and motion
 app/Sources/Model.swift          decoding, roll-up, actions, cards and search
 app/build.sh                     build and ad-hoc sign Jobs.app
+app/media.sh                     remake docs/media/panel.gif from the fixtures
 app/jobs-menubar.plist.template  login item, filled by build.sh
 app/tests/                       decode, colour and card check
 docs/status-file.md              the status file contract
+docs/media/panel.gif             the gif at the top of this page
 examples/write-status.sh         a writer that follows it
 registry.sample.json             three example jobs
 tests/                           bin/jobs tests and fixtures
 ```
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

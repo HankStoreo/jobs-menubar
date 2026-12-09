@@ -57,7 +57,7 @@ Then quit the app from its panel (Quit) and delete this folder. Use the bundle i
 ## Working in this repo
 
 - Verify a change with `make check`: both test suites, the build, the version and link checks. `make help` lists the rest. `make setup` turns on the git hooks.
-- `bin/`, `app/`, `tests/`, `examples/`, `docs/status-file.md`, `registry.sample.json`, `README.md` and `.gitignore` are exported from the maintainer's source on each release (marked in `.gitattributes`). A pull request is welcome; an accepted change is applied at the source and arrives here with the next export.
+- `bin/`, `app/`, `tests/`, `examples/`, `docs/status-file.md`, `docs/media/panel.gif`, `registry.sample.json`, `README.md` and `.gitignore` are exported from the maintainer's source on each release (marked in `.gitattributes`). A pull request is welcome; an accepted change is applied at the source and arrives here with the next export.
 - Tests use the invented fixtures in `tests/fixtures/` with the clock fixed. Never point them at a real registry or `~/Library/LaunchAgents`.
 - Debug never passes Claude Code's skip-permissions flag; a test checks the word isn't in `bin/jobs`.
 
