@@ -16,8 +16,8 @@ concurrency:
 jobs:
   check:
     # The app is macOS-only (AppKit, SwiftUI) and bin/jobs targets the python3 macOS ships,
-    # so the gate runs on macOS: both test suites and the build, through make check.
-    runs-on: macos-14
+    # so the gate runs on macOS (macos-26: GitHub no longer runs macos-14): both test suites and the build, through make check.
+    runs-on: macos-26
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
